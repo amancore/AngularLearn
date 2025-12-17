@@ -1,0 +1,23 @@
+<!-- which is updated only once  -->
+<p>data-binding works!</p>
+<!-- interpolation in the angular  -->
+<p>{{courseName}}</p>
+<!-- <p>{{current}}</p> -->
+<!-- <p>{{isActive}}</p> -->
+<!-- <p>{{rollNo}}</p> -->
+
+<!-- 👉 Interpolation = text only -->
+<!-- 👉 Property binding = inputs, attributes, logic -->
+ <!-- this sets the value at the inital render only not later on rebind -->
+<!-- <input type="text" value={{courseName}}> -->
+<input type="text" [value]="courseName">
+<!-- <span class="secondary">fuckeuyp</span> -->
+
+<!-- two way data binding -->
+<input type="text" [(ngModel)]="courseName">
+<button (click)="funcClick()">send button</button>
+<select name="city" id="" (change)="optionChange()">
+	<option value="">a</option>
+	<option value="">b</option>
+	<option value="">c</option>
+</select>
